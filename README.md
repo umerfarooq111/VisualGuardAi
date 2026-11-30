@@ -737,7 +737,7 @@ pytest -v
 ### Final Year Project Team
 - **Umer Farooq** — Roll No: `23P0039`
 - **Imran Ullah** — Roll No: `[Insert Roll Number]`
-- **Azmat Ullah Khan** — Roll No: `[Insert Roll Number]`
+- **[Azmat Ullah Khan](https://github.com/azmatullahkhandev)** — Roll No: `23P0616`. Developed the AI pipeline for face and license plate detection, tracking, and video redaction.
 
 ### Academic Project Details
 - **Project Title:** VisualGuard AI: An AI-Based Visual Privacy Protection System
